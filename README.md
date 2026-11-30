@@ -7,6 +7,8 @@ against the same frozen multimodal embedding space. No training, no fine-tuning
 — a pure vector-cache build over a **frozen** NVIDIA Nemotron vision-language
 embedding model.
 
+![INSTAR Search Agent](./instar_search_agent_architecture.png)
+
 ## I. What this repository does
 
 - **Specification-driven agentic coding.** The code in this repo is a
